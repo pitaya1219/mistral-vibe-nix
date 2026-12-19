@@ -9,7 +9,7 @@
   cli = {
     name = "mistral-vibe-cli-rust-deps";
     cargoRoot = "vibe/cli-rust";
-    hash = "sha256-IRyaL8DPQp+eKIHjntqVL1tjqjoDW9j/grkZnK+CiAs=";
+    hash = "sha256-pfmkeQnKLT1oNUpX3vuro0Q8ONPMzFVS5FNspbnl7V8=";
   };
 
   harness = {
